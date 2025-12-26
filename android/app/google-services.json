@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193697133480",
+    "project_id": "deberautonomomoviles",
+    "storage_bucket": "deberautonomomoviles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193697133480:android:1758dcaf003cbab8ede39d",
+        "android_client_info": {
+          "package_name": "com.example.deber_autono_moviles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFVHbDN_r--oCM17ut5xqVSyOCLeX18SA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
